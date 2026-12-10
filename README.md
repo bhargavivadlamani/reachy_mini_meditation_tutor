@@ -15,6 +15,11 @@ tags:
 
 Timed breathing sessions for Reachy Mini (works in simulation or on a real robot).
 
+> **Fork note:** this is a fork of [suhaasteja/reachy_mini_meditation_tutor](https://github.com/suhaasteja/reachy_mini_meditation_tutor). My contributions, all merged upstream:
+> - Voice guidance with second-by-second counting during breathing phases (`meditation_guide_profile/`)
+> - Smoother robot head/antenna movement for inhale and exhale
+> - Redesigned app UI controls (`static/index.html`, `main.js`, `style.css`)
+
 - Inhale: 5s
 - Exhale: 8s
 - Sessions: 3 / 5 / 10 minutes
